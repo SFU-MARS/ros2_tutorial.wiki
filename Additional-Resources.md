@@ -1,5 +1,5 @@
 ## Generally useful online tutorials
-- [A big list of tutorials](https://automaticaddison.com/tutorials/) from Automatic Addison. The following are especially relevant:
+- [A big list of tutorials](https://automaticaddison.com/tutorials/) from Automatic Addison, including the following.
   - [Even more detailed guide to nav2](https://automaticaddison.com/the-ultimate-guide-to-the-ros-2-navigation-stack/)
   - [Short explanation of transforms](https://automaticaddison.com/coordinate-frames-and-transforms-for-ros-based-mobile-robots/)
   - [Writing an odometry publisher](https://automaticaddison.com/how-to-publish-wheel-odometry-information-over-ros/)
