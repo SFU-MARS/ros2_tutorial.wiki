@@ -1,12 +1,12 @@
-## Forcing simulations to run locally (advanced)
-This is useful for avoiding broadcasting any messages to the network
-
-### On host computer
-Run `sudo ip link set lo multicast on` in terminal
-
-### Inside the dev container
-1. In `~/.bashrc`, change the line `export CYCLONEDDS_URI=/workspaces/ros2_tutorial/cyclonedds.xml` to `export CYCLONEDDS_URI=/workspaces/ros2_tutorial/cyclonedds_lo.xml`
-2. Run `ros2 daemon stop && ros2 daemon start` in terminal
+## Generally useful online tutorials
+- [A big list of tutorials](https://automaticaddison.com/tutorials/) from Automatic Addison. The following are especially relevant:
+  - [Even more detailed guide to nav2](https://automaticaddison.com/the-ultimate-guide-to-the-ros-2-navigation-stack/)
+  - [Short explanation of transforms](https://automaticaddison.com/coordinate-frames-and-transforms-for-ros-based-mobile-robots/)
+  - [Writing an odometry publisher](https://automaticaddison.com/how-to-publish-wheel-odometry-information-over-ros/)
+- [Guide](https://docs.nav2.org/setup_guides/index.html) for setting up a new robot, including
+  - [Transforms](https://docs.nav2.org/setup_guides/transformation/setup_transforms.html)
+  - [Odometry](https://docs.nav2.org/setup_guides/odom/setup_odom.html)
+- [Short explanation of ROS2 composition](https://www.stereolabs.com/docs/ros2/ros2-composition) in the context of the Zed cameras
 
 ## Rosbags
 Rosbags are used to record ROS data.
