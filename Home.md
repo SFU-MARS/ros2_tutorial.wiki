@@ -22,7 +22,7 @@ Typically, there will be at least two computers running during robotics experime
 
 ### Setting up the host computer
 1. Clone this repo
-2. [Build the dev container]()
+2. [Build the dev container](https://github.com/SFU-MARS/ros2_tutorial/wiki/Building-the-dev-container)
 3. Run `ifconfig` in a terminal on the **host** to obtain the desired network interface 
   - It should be something like `eth0` or `enp39s0` for ethernet connections, or `wlan0` for wireless connections
 
