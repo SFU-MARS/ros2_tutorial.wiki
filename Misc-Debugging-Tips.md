@@ -26,4 +26,4 @@ The following saves stdout to a log file while still having the log display in t
   - `ros2 param list`
   - `ros2 param get <node> <parameter>`
   - `ros2 param set <node> <parameter> <value>`
-    - Use parameter callback to allow parameter setting while node is running. See [lidar_postprocess_node.py](http://10.8.0.3/research/common/robot_utils/-/blob/depth_to_scan/robot_utils/lidar_postprocess_node.py?ref_type=heads) for a Python example and `src/qbot_platform_driver_interface.cpp` for a C++ example
+    - Use parameter callback to allow parameter setting while node is running.
