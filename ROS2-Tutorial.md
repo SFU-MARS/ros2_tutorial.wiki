@@ -12,7 +12,7 @@ Welcome to the ROS2 Tutorial wiki!
 - `ros2 launch ...` will run multiple nodes at once from a launch file; launch files can be nested
 
 ## Quickstart for nav2
-Typically, there will be at least two computers running during robotics experiments. These computers constantly communicate with each toher
+Typically, there will be at least two computers running during robotics experiments. These computers constantly communicate with each other
 1. A host computer (e.g. a laptop or desktop computer) preferably running Ubuntu (virtual machines highly discouraged)
     - Normally, lots of things need to be installed on the computer, and often packages will not on a different computer with different things installed.
     - Virtual/Conda environments would normally be the solution, but unfortunately ROS2 does not work well with those
