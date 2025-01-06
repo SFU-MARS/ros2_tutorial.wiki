@@ -52,4 +52,6 @@ export CYCLONEDDS_URI=~/ros2_ws/cyclonedds.xml # Make sure the workspace directo
 2. Install cyclonedds if needed: `sudo apt install ros-humble-rmw-cyclonedds-cpp`
 3. Make sure the the network interface in `cyclonedds.xml` is correct
 
+## [Misc Debugging Tips](https://github.com/SFU-MARS/ros2_tutorial/wiki/Misc-Debugging-Tips)
+
 ## [Additional Resources](https://github.com/SFU-MARS/ros2_tutorial/wiki/Additional-Resources)
