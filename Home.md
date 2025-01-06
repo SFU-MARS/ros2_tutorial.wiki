@@ -1,6 +1,6 @@
 Welcome to the ROS2 Tutorial wiki!
 
-## Basic tutorials
+## Basic ROS2 Tutorials
 - [ROS2 crash course](https://roboticsbackend.com/how-to-learn-ros2/)
 - [Instructions for getting started with nav2](https://docs.nav2.org/getting_started/index.html)
 - [A more detailed overview of nav2](https://roboticsbackend.com/ros2-nav2-tutorial/#Start_the_SLAM_functionality_and_RViz)
@@ -52,6 +52,6 @@ export CYCLONEDDS_URI=~/ros2_ws/cyclonedds.xml # Make sure the workspace directo
 2. Install cyclonedds if needed: `sudo apt install ros-humble-rmw-cyclonedds-cpp`
 3. Make sure the the network interface in `cyclonedds.xml` is correct
 
-## [Misc Debugging Tips](https://github.com/SFU-MARS/ros2_tutorial/wiki/Misc-Debugging-Tips)
+## [Useful Debugging Tips](https://github.com/SFU-MARS/ros2_tutorial/wiki/Useful-Debugging-Tips)
 
 ## [Additional Resources](https://github.com/SFU-MARS/ros2_tutorial/wiki/Additional-Resources)
