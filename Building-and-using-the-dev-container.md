@@ -31,3 +31,13 @@ In the dialog, select "Remote Containers: Reopen in container"
 VSCode will build the dockerfile inside of `.devcontainer` for you.  If you open a terminal inside VSCode (Terminal->New Terminal), you should see that your username has been changed to `ros`, and the bottom left green corner should say "Dev Container"
 
 ![template_container](https://user-images.githubusercontent.com/6098197/91332895-adbf1500-e781-11ea-8afc-7a22a5340d4a.png)
+
+## Forcing simulations to run locally (advanced)
+This is useful for avoiding broadcasting any messages to the network
+
+### On host computer
+Run `sudo ip link set lo multicast on` in terminal
+
+### Inside the dev container
+1. In `~/.bashrc`, change the line `export CYCLONEDDS_URI=/workspaces/ros2_tutorial/cyclonedds.xml` to `export CYCLONEDDS_URI=/workspaces/ros2_tutorial/cyclonedds_lo.xml`
+2. Run `ros2 daemon stop && ros2 daemon start` in terminal
