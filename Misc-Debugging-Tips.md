@@ -1,7 +1,7 @@
 ## Logging trick
 The following saves stdout to a log file while still having the log display in terminal:
 - `ros2 launch <package> <launch file> | tee <log file>`
-  - e.g. `ros2 launch qbot_driver bringup.launch.py | tee qbot_bringup_debug.log`
+  - e.g. `ros2 launch nav2_bringup tb3_simulation_launch.py | tee tb3_bringup_debug.log`
 - This can be useful for closely inspecting the logs, or to copy content from the logs
 
 ## For debugging transforms:
