@@ -5,7 +5,7 @@ Welcome to the ROS2 Tutorial wiki!
 - [Instructions for getting started with nav2](https://docs.nav2.org/getting_started/index.html)
 - [A more detailed overview of nav2](https://roboticsbackend.com/ros2-nav2-tutorial/#Start_the_SLAM_functionality_and_RViz)
 
-### Quick tips:
+### Quick tips
 - In ROS2, different nodes that represent software packages that perform things like sensor processing and planning.
     - Nodes communicate with each other through topics, services, and actions
 - `ros2 run ...` will run a single node
