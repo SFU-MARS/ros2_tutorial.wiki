@@ -1,4 +1,6 @@
 ## Generally useful online tutorials
+- [Instructions for getting started with nav2](https://docs.nav2.org/getting_started/index.html), which uses a big launch file that could be a useful reference for creating launch files
+- [A more detailed overview of nav2](https://roboticsbackend.com/ros2-nav2-tutorial/#Start_the_SLAM_functionality_and_RViz)
 - [A big list of tutorials](https://automaticaddison.com/tutorials/) from Automatic Addison, including the following.
   - [Even more detailed guide to nav2](https://automaticaddison.com/the-ultimate-guide-to-the-ros-2-navigation-stack/)
   - [Short explanation of transforms](https://automaticaddison.com/coordinate-frames-and-transforms-for-ros-based-mobile-robots/)
@@ -7,6 +9,7 @@
   - [Transforms](https://docs.nav2.org/setup_guides/transformation/setup_transforms.html)
   - [Odometry](https://docs.nav2.org/setup_guides/odom/setup_odom.html)
 - [Short explanation of ROS2 composition](https://www.stereolabs.com/docs/ros2/ros2-composition) in the context of the Zed cameras
+- [Wikipedia page on conversion between Euler angles and Quaternions](https://en.wikipedia.org/wiki/Conversion_between_quaternions_and_Euler_angles)
 
 ## Rosbags
 Rosbags are used to record ROS data.
