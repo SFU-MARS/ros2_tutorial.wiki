@@ -20,6 +20,29 @@ Typically, there will be at least two computers running during robotics experime
 2. A computer in a robot
     - Everything ROS-related on robot is installed on the host (i.e. we do not run a dev container on the robot)
 
+### Ubuntu on WSL2
+
+If you plan to install Ubuntu on Windows using WSL2 instead of setting up a native Ubuntu system, follow these steps. Otherwise, you can skip this section.
+
+1. **Download and Install WSL**  
+   Ensure that WSL (Windows Subsystem for Linux) is installed on your system. You can do this using PowerShell.
+
+2. **Set WSL to Use Version 2**  
+   Open PowerShell with administrator privileges and run the following command to set WSL2 as the default:  
+     ```bash
+     wsl --set-default-version 2
+     ```  
+
+3. **Install Ubuntu 22.04**  
+   Install the Ubuntu 22.04, by running:  
+     ```bash
+     wsl --install -d Ubuntu-22.04
+     ```  
+
+4. **Proceed to the Next Section**  
+   After completing the setup, you're ready to move on to the next section.
+
+
 ### Setting up the host computer
 1. Clone this repo
 2. [Build the dev container](https://github.com/SFU-MARS/ros2_tutorial/wiki/Building-and-using-the-dev-container)
