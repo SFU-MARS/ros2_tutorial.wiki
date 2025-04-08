@@ -58,6 +58,17 @@ If you plan to install Ubuntu on Windows using WSL2 instead of setting up a nati
   - Stop the simulation (Ctrl + C in terminal) and restart the simulation
   - Run `pkill -9 gzclient` and/or `pkill -9 gzserver` in the terminal before restarting the simulation
 
+- If Rviz does not load the map correctly, the following may help  
+  - Stop Rviz  
+  - Run `sudo gedit /opt/ros/humble/share/turtlebot3_navigation2/param/burger.yaml` and replace `robot_model_type: "differential"` with `robot_model_type: "nav2_amcl::DifferentialMotionModel"`  
+  - Save the YAML file and restart Rviz  
+
+- If you installed Docker Desktop rather than Docker Server directly and encountered errors during the Docker build  
+  - Uninstall Docker Desktop directly  
+  - Install Docker Server directly, clean the build cache, and rebuild it
+
+ 
+
 #### Installing packages that come with the dev container (including ones we may create as part of a project)
 - Build and source packages
     - `colcon build --symlink-install`
