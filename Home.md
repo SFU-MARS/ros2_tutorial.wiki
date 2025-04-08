@@ -63,7 +63,7 @@ If you plan to install Ubuntu on Windows using WSL2 instead of setting up a nati
   - Run `sudo gedit /opt/ros/humble/share/turtlebot3_navigation2/param/burger.yaml` and replace `robot_model_type: "differential"` with `robot_model_type: "nav2_amcl::DifferentialMotionModel"`  
   - Save the YAML file and restart Rviz  
 
-- If you installed Docker Desktop rather than Docker Server directly and encountered errors during the Docker build, the following might help:  
+- If you installed Docker Desktop (on Ubuntu 22.04) rather than Docker Server directly and encountered errors during the Docker build, the following might help:  
   - Uninstall Docker Desktop completely  
   - Install Docker Server directly, clean the build cache, and rebuild
 
