@@ -54,18 +54,18 @@ If you plan to install Ubuntu on Windows using WSL2 instead of setting up a nati
 2. Run turtlebot3 simulation: `ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False`
 
 #### Known issues
-- If Gazebo does not load correctly (e.g. the turtlebot is not found), the following may help
+- If Gazebo does not load correctly (e.g. the turtlebot is not found), the following may help:
   - Stop the simulation (Ctrl + C in terminal) and restart the simulation
   - Run `pkill -9 gzclient` and/or `pkill -9 gzserver` in the terminal before restarting the simulation
 
-- If Rviz does not load the map correctly, the following may help  
+- If Rviz does not load and display the map correctly, the following may help:  
   - Stop Rviz  
   - Run `sudo gedit /opt/ros/humble/share/turtlebot3_navigation2/param/burger.yaml` and replace `robot_model_type: "differential"` with `robot_model_type: "nav2_amcl::DifferentialMotionModel"`  
   - Save the YAML file and restart Rviz  
 
-- If you installed Docker Desktop rather than Docker Server directly and encountered errors during the Docker build  
-  - Uninstall Docker Desktop  
-  - Install Docker Server directly, clean the build cache, and rebuild it
+- If you installed Docker Desktop rather than Docker Server directly and encountered errors during the Docker build. The following might help:  
+  - Uninstall Docker Desktop completely  
+  - Install Docker Server directly, clean the build cache, and rebuild
 
  
 
