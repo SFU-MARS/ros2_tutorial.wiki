@@ -64,7 +64,7 @@ If you plan to install Ubuntu on Windows using WSL2 instead of setting up a nati
   - Save the YAML file and restart Rviz  
 
 - If you installed Docker Desktop rather than Docker Server directly and encountered errors during the Docker build  
-  - Uninstall Docker Desktop directly  
+  - Uninstall Docker Desktop  
   - Install Docker Server directly, clean the build cache, and rebuild it
 
  
